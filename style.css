@@ -377,3 +377,4 @@ nav .links a{flex:none}
 .bio h4{font-size:21px;margin-bottom:4px}
 .bio p{color:#C3D3DE;margin:0;font-size:15px}
 @media (max-width:900px){.bio{grid-template-columns:minmax(0,1fr)}.bio > div + div{padding-left:0;border-left:0;border-top:1px solid var(--line)}}
+.stats .k{font-size:clamp(40px,min(5.6vw,76px),76px);white-space:nowrap;padding-bottom:.08em}
