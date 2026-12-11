@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skylar Brown · UX Portfolio</title>
+<meta name="claude:search" content="A personal UX design portfolio website with one interactive case study about a campus navigation and emergency guidance app. Visitors explore research, an empathy map, persona tabs, a storyboard carousel, a clickable phone wireframe, a test plan and animated usability charts. Dark, sleek layout with teal accents. Also known as a UX case study or HCI portfolio.">
+<meta name="description" content="Skylar Brown, Usability Analyst and Front-End Designer. Case study: HARRIET Campus Companion.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="prog"></div>
+<nav aria-label="Sections">
+  <a class="logo" href="#top">Skylar<span>.</span></a>
+  <div class="links">
+    <a href="#case">Case study</a><a href="#role">Role</a><a href="#research">Research</a><a href="#define">Define</a>
+    <a href="#ideate">Ideate</a><a href="#emotion">Emotion</a><a href="#prototype">Prototype</a><a href="#test">Test</a><a href="#results">Results</a><a href="#learned">Learnings</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="top">
+  <div class="w">
+    <div>
+      <div class="hi rv"><img src="assets/skylar.jpg" alt="Skylar Brown"><div><b>Skylar Brown</b><span class="mut">Usability Analyst · Front-End Designer</span></div></div>
+      <h1 class="rv">Evaluating whether products deliver <em>real value</em> to the people they serve.</h1>
+      <p class="lead rv">Computer science student at Howard University, graduating Fall 2026. In CSCI 379 I helped build HARRIET, a campus companion that guides students and visitors to safety, and I ran the usability study that shaped its final version.</p>
+      <div class="cta rv">
+        <a class="btn p" href="#case">View the case study ↓</a>
+        <a class="btn g" href="https://mess-flint-96885179.figma.site/" target="_blank" rel="noopener">Try the live prototype ↗</a>
+        <a class="btn g" href="https://www.linkedin.com/in/skylar-brown27/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      </div>
+      <div class="chips rv"><span class="chip">Usability testing</span><span class="chip">User flows</span><span class="chip">Figma Make</span><span class="chip">SUS · HEART</span><span class="chip">Accessibility</span></div>
+    </div>
+    <div class="rv">
+      <div class="phone float"><div class="scr" id="heroScr"></div></div>
+      <div class="dots" id="heroDots" aria-label="Prototype screens"></div>
+    </div>
+  </div>
+</header>
+
+<div class="marq" aria-hidden="true"><div><span>Usability testing</span><span>User research</span><span>Think-aloud studies</span><span>SUS</span><span>HEART metrics</span><span>User flows</span><span>Figma Make</span><span>Accessibility</span><span>Personas</span><span>Storyboards</span><span>Task analysis</span><span>Usability testing</span><span>User research</span><span>Think-aloud studies</span><span>SUS</span><span>HEART metrics</span><span>User flows</span><span>Figma Make</span><span>Accessibility</span><span>Personas</span><span>Storyboards</span><span>Task analysis</span></div></div>
+<!-- CASE OVERVIEW -->
+<section id="case" class="alt">
+  <div class="w">
+    <div class="head rv">
+      <div><div class="tag">Case study <i>· Team Navy Blue · 2026</i></div><h2>HARRIET Campus Companion</h2></div>
+      <p class="lead">A mobile app plus a guidance robot that uses light, sound and movement to help people on campus answer three questions fast in an emergency: <b>Am I affected? Where do I go? What do I do next?</b></p>
+    </div>
+    <div class="stats rv">
+      <div><div class="k" data-n="10">0</div><div class="kl">students in my moderated think-aloud study</div></div>
+      <div><div class="k" data-n="94" data-s="%">0</div><div class="kl">task completion, 47 of 50 attempts</div></div>
+      <div><div class="k" data-n="78.75" data-d="2">0</div><div class="kl">mean SUS, above the 68 benchmark and my 75 target</div></div>
+      <div><div class="k" data-n="5">0</div><div class="kl">usability fixes carried into Version 2</div></div>
+    </div>
+    <p class="quote rv">"How might we give people in affected campus areas clear, location-specific instructions so they can act quickly without feeling overwhelmed or panicked?"</p>
+    <div class="proc rv">
+      <a href="#research"><b>Research</b><span>Interviews, surveys, building observation</span></a>
+      <a href="#define"><b>Define</b><span>Empathy map, POV, personas</span></a>
+      <a href="#ideate"><b>Ideate</b><span>Storyboards, task analysis, journeys</span></a>
+      <a href="#prototype"><b>Prototype</b><span>Hi-fi wireframes in Figma Make</span></a>
+      <a href="#test"><b>Evaluate</b><span>Test plan, 10-person study, Version 2</span></a>
+    </div>
+    <p class="mut rv" style="font-size:14px;margin-top:22px">Artifacts are marked <span class="own i" style="margin:0">Individual</span> for my own work and <span class="own t" style="margin:0">Team</span> for shared work I contributed to.</p>
+  </div>
+</section>
+
+<!-- ROLE -->
+<section id="role">
+  <div class="w">
+    <div class="head rv">
+      <div><div class="tag">Who I am</div><h2>Role and contributions</h2></div>
+      <div>
+        <p class="lead">Each member of Team Navy Blue served as a front-end designer with a UX specialization. As <b>Usability Analyst</b>, I evaluated whether HARRIET delivered measurable value to its target audience of students, campus visitors and faculty.</p>
+        <p class="mut">My interest is in assessing a product's value to its intended users rather than building features for their own sake. I aim for every design decision to trace back to a documented user need and to be validated with evidence.</p>
+      </div>
+    </div>
+    <div class="bio rv">
+      <div><div class="tag">Education</div><h4>B.S. Computer Science</h4><p>Howard University · Fall 2026 graduate</p></div>
+      <div><div class="tag">Research</div><h4>HCI CHANGE Lab</h4><p>Undergraduate researcher in AI and adaptive learning</p></div>
+      <div><div class="tag">Career goal</div><h4>IP Law &amp; Tech Law/Policy</h4><p>Shaping how emerging AI is governed and protected</p></div>
+    </div>
+    <div class="roles rv">
+      <div class="c h"><div class="tag">UX role</div><h4 style="font-size:24px;margin-bottom:8px">Usability Analyst</h4><p>Applied usability principles and testing metrics to HARRIET. Ran user research, wrote the test tasks, measured task success, observed behavior, and flagged confusing areas with specific fixes for navigation and clarity.</p></div>
+      <div class="c h"><div class="tag">Front-end role</div><h4 style="font-size:24px;margin-bottom:8px">Flows &amp; screen connections</h4><p>Created and refined user flows and prototype interactions so people move logically between the home dashboard, map, emergency tools, resources and HARRIET support.</p></div>
+    </div>
+    <h3 class="rv">What I contributed</h3>
+    <div class="nums rv">
+      <div class="c h"><h4>Built the first prototype</h4><p>Designed "Campus Safe," the hi-fi wireframes and Figma Make prototype: a color-shifting alert, step-by-step safe route and a two-button safety check-in.</p></div>
+      <div class="c h"><h4>Wrote the test plan</h4><p>Moderator script, five realistic tasks, observation guide, scoring rubric, SUS questionnaire, open-ended questions and HEART targets.</p></div>
+      <div class="c h"><h4>Ran and reported the study</h4><p>Moderated sessions, logged completions, errors and quotes, and presented methodology, results, SUS and HEART in our final presentation.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research" class="alt">
+  <div class="w">
+    <div class="head rv">
+      <div><div class="tag">Research <i>· Surveys &amp; observation</i></div><h2>Listening before designing <span class="own i">Individual</span></h2></div>
+      <p class="lead">A safety app needs location data, so I first asked students how they decide what to share and which platforms to trust. Then I watched how people really move through a campus building.</p>
+    </div>
+
+    <h3 class="rv">Intercept interviews</h3>
+    <div class="rv">
+      <div class="tabs" data-tabs="iv"><button class="on">Never share</button><button>Deciding to share</button><button>Judging security</button></div>
+      <div data-panes="iv">
+        <div class="pane on"><div class="g2"><div><p class="mut">Q1. What are you never willing to share for research?</p><p class="quote">"Won't share photos, locations, messages, camera access… Press accept before looking, doesn't care, nothing too personal."</p></div><div class="c"><ul><li>Identity-theft data: SSN, passport numbers, passwords</li><li>Finances and card info (uses Apple Pay instead)</li><li>Anything about intimate life or trauma</li><li>Information about <b>other people</b> and relationships</li></ul></div></div></div>
+        <div class="pane"><div class="g2"><div><p class="mut">Q2. How do you evaluate the data you're willing to share?</p><p class="quote">"It depends on how personal it is. Is it about only me or other people I know."</p></div><div class="c"><ul><li>Share only what's necessary for the task</li><li>Ask how it could impact my community</li><li>Is it actually improving my experience?</li><li>Check reviews, ask family or peers</li></ul></div></div></div>
+        <div class="pane"><div class="g2"><div><p class="mut">Q3. How do you assess the security of a platform?</p><p class="quote">"If it looks neat, security locks on browser. No data breaches. Pop-up site, red flag."</p></div><div class="c"><ul><li>Lock icon and https in the address bar</li><li>Clean UI, correct spelling, no pop-up ads</li><li>Familiar domain endings, easy log-in, 2FA</li><li>Word of mouth over formal proof</li></ul></div></div></div>
+      </div>
+    </div>
+    <div class="note rv"><b>Team synthesis:</b> across 50+ interviews we found six themes, led by one insight: <b>privacy is contextual, not absolute.</b> That became optional location sharing, transparent permissions and minimal data collection in HARRIET.</div>
+
+    <h3 class="rv">The quantitative survey I drafted</h3>
+    <div class="g3 rv">
+      <div class="c h"><div class="tag">Usability</div><ul><li>The app uses familiar functions</li><li>The app is easy to use</li><li>I understand how to navigate it</li></ul></div>
+      <div class="c h"><div class="tag">Trust</div><ul><li>I trust it to guide me to safety</li><li>How likely are you to use it in an emergency?</li><li>How likely are you to trust its directions?</li></ul></div>
+      <div class="c h"><div class="tag">Informativity</div><ul><li>How likely would you rely on the information in this app?</li></ul><p class="mut" style="font-size:14px">Paired with SUS, timed tasks and observation, since SUS alone can't show whether someone picked the right route.</p></div>
+    </div>
+    <p class="rv mut" style="font-size:14.5px">Forms: <a href="https://forms.gle/XMzNWHJuiiG8gPJ8A" target="_blank" rel="noopener">participant sign-up ↗</a> · <a href="https://forms.gle/kb3WWRjkC7kPcc5TA" target="_blank" rel="noopener">research survey ↗</a></p>
+
+    <h3 class="rv" id="observations">Observation: the Mackey Building</h3>
+    <div class="g2 rv" style="align-items:start">
+      <figure><img src="assets/safety-map.jpg" alt="Building safety and emergency operations map of Mackey Building"><figcaption>My building safety map: exits, high-traffic zones, accessible routes and hazards. Click to enlarge.</figcaption></figure>
+      <div>
+        <div class="tabs" data-tabs="ob"><button class="on">Movement</button><button>Crowding</button><button>Accessibility</button></div>
+        <div data-panes="ob">
+          <div class="pane on"><ul class="pl"><li>Two main ground-level doors carry most traffic, especially from shuttles.</li><li>The basement back door is second, used by students from Georgia Ave housing to skip the hill.</li><li>Stairs beat elevators; elevators get used mostly from the basement up.</li></ul></div>
+          <div class="pane"><ul class="pl"><li>Students gather outside the innovation space after class.</li><li>Congestion forms by the ground-floor side emergency exit.</li><li>Regulars showed no confusion, backtracking or missed exits.</li></ul></div>
+          <div class="pane"><ul class="pl"><li>Main entrance has steps and no ramp.</li><li>The step-free ground entrance stays locked as an emergency exit.</li><li>Narrow passage where stairs, exit and lounge meet.</li><li>Poorly lit basement relying on daylight.</li></ul></div>
+        </div>
+        <div class="note"><b>So what:</b> an evacuation route has to account for post-class crowding and step-free paths, not just distance.</div>
+        <div class="g2" style="gap:12px"><figure><img src="assets/obs-sketch-1.jpg" alt="Paper sketch of event list"><figcaption>Sketch: event list</figcaption></figure><figure><img src="assets/obs-sketch-2.jpg" alt="Paper sketch of campus route map"><figcaption>Sketch: route map</figcaption></figure></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DEFINE -->
+<section id="define">
+  <div class="w">
+    <div class="head rv">
+      <div><div class="tag">Define <i>· Empathy map &amp; POV</i></div><h2>Meet Alex <span class="own i">Individual</span></h2></div>
+      <p class="lead">I distilled the interviews into one person: Alex Jackson, a 20-year-old Howard student who is cautious about data, but not paranoid.</p>
+    </div>
+    <div class="emp rv">
+      <div class="c h"><h4>Says</h4><ul><li>"Give what's necessary, I'll give what's needed."</li><li>"Is it about only me or other people I know?"</li><li>"Pop-up site is a red flag."</li></ul></div>
+      <div class="c h"><h4>Thinks</h4><ul><li>How could this data impact my community?</li><li>Is sharing this actually helping me?</li><li>If it looks janky, it isn't safe.</li></ul></div>
+      <div class="c h"><h4>Does</h4><ul><li>Accepts cookies, skims terms</li><li>Checks for the lock icon and a clean UI</li><li>Asks family or a trusted adult first</li></ul></div>
+      <div class="c h"><h4>Feels</h4><ul><li>Cautious, not paranoid</li><li>Responsible for friends' privacy</li><li>Reassured by design more than proof</li></ul></div>
+      <div class="mid">Alex<br>Jackson</div>
+    </div>
+    <div class="g2 rv" style="margin-top:30px">
+      <div><div class="tag">POV statement</div><p class="quote" style="margin-top:6px">For Alex, security is more aesthetic than proven, and it matters most when a choice could expose someone else.</p></div>
+      <div class="c"><h4>What surprised me</h4><p>Alex is casual about their own data but careful the moment a friend's location, messages or identity are on the line. That reframed safety as <i>protecting the people around you</i>, and led to HARRIET's opt-in, time-limited location sharing.</p></div>
+    </div>
+
+    <h3 class="rv" id="personas">Personas <span class="own t">Team</span><span class="own i">Alex: Individual</span></h3>
+    <div class="rv">
+      <div class="tabs" data-tabs="pe"><button class="on">Alex Jackson</button><button>Monique Carter</button><button>Dr. Marcus Bell</button></div>
+      <div data-panes="pe" id="personaPanes"></div>
+    </div>
+  </div>
+</section>
+
+<!-- IDEATE -->
+<section id="ideate" class="alt">
+  <div class="w">
+    <div class="head rv">
+      <div><div class="tag">Ideate <i>· Storyboards</i></div><h2>From a dorm sketch to a guide robot <span class="own i">Individual</span></h2></div>
+      <p class="lead">My hand-drawn storyboard imagined a student asleep when a fire starts, and a glowing rolling robot, nicknamed "LEBRON," leading everyone out. That idea became HARRIET's physical guide.</p>
+    </div>
+    <div class="g2 rv" style="align-items:start">
+      <figure><img src="assets/storyboard-sketch.jpg" alt="Hand-drawn four-panel storyboard dated 09/23/2026" style="max-height:560px;width:auto;margin:0 auto"><figcaption>09/23 sketch: student sleeping → fire triggers alarm → robot rolls down the hall → students follow it outside.</figcaption></figure>
+      <div>
+        <div class="c" style="margin-bottom:16px"><ul class="pl"><li><b>User:</b> students who live on campus</li><li><b>Goal:</b> safe evacuation</li><li><b>Task:</b> follow the glowing robot to the nearest, safest exit</li><li><b>Variables:</b> people vs. exits, with time as the constant</li></ul></div>
+        <figure><img src="assets/robot-floorplan.jpg" alt="Whiteboard floorplan sketch of robot path in a dorm hallway"><figcaption>Robot behavior brainstorm: the hallway path on a whiteboard.</figcaption></figure>
+      </div>
+    </div>
+    <h3 class="rv">The refined storyboard · swipe through</h3>
+    <div class="rv">
+      <div class="car" id="sb"></div>
+      <div class="cnav"><button id="sbPrev" aria-label="Previous panel">←</button><button id="sbNext" aria-label="Next panel">→</button><span class="mut" style="font-size:14px;margin-left:8px"><span class="st" style="background:var(--teal)"></span>guiding <span class="st" style="background:var(--amber);margin-left:12px"></span>route change <span class="st" style="background:var(--green);margin-left:12px"></span>safe</span></div>
+    </div>
+
+    <h3 class="rv" id="journeys">User journey · task analysis <span class="own i">Individual</span></h3>
+    <p class="rv mut">Click a step. This goal-by-goal breakdown became the screen list for my prototype and the tasks in my test plan.</p>
+    <div class="ta rv">
+      <ol class="tl" id="taList"></ol>
+      <div class="c tdet" id="taDet"></div>
+    </div>
+
+    <h3 class="rv">Monique's emergency journey <span class="own t">Team</span></h3>
+    <div class="jr rv">
+      <div><small>01 · Alert</small><h4>Receive alert</h4><p class="mut" style="font-size:14.5px">Gets a clear directive and understands the immediate action.</p></div>
+      <div><small>02 · Navigate</small><h4>Find the route</h4><p class="mut" style="font-size:14.5px">Uses HARRIET for the evacuation route and accessibility info.</p></div>
+      <div><small>03 · Assist</small><h4>Follow guidance</h4><p class="mut" style="font-size:14.5px">Short directional prompts while she keeps her group together.</p></div>
+      <div><small>04 · Arrive</small><h4>Reach assembly area</h4><p class="mut" style="font-size:14.5px">Confirms arrival and accounts for every student.</p><p class="fut">Future: automated headcounts</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EMOTION -->
+<section id="emotion">
+  <div class="w">
+    <div class="head rv">
+      <div><div class="tag">Empathize <i>· Emotional mapping</i></div><h2>Designing for how people feel <span class="own i">Individual</span></h2></div>
+      <p class="lead">How a student feels moving through an emergency with HARRIET, from the first alert to the safety check-in. Hover or tap each moment to see what they think, the evidence behind it, and how the design responds.</p>
+    </div>
+    <div class="emo rv">
+      <div class="emo-chart"><svg id="emoSvg" role="img" aria-label="Emotional journey curve across eight stages of an emergency"></svg></div>
+      <div class="emo-steps" id="emoSteps"></div>
+      <div class="emo-det" id="emoDet" aria-live="polite"></div>
+      <p class="mut" style="font-size:13.5px;margin-top:14px">Synthesized from my storyboard, interviews, building observation, cognitive walkthrough and the 10-person usability study.</p>
+    </div>
+    <h3 class="rv">Emotional cues I tracked in testing</h3>
+    <div class="g2 rv">
+      <div class="c h"><div class="tag" style="color:var(--amber)">Friction signals</div><ul class="pl"><li>"There's too much information."</li><li>"I wouldn't read all of this during an emergency."</li><li>"I don't know which thing I'm supposed to press."</li></ul></div>
+      <div class="c h"><div class="tag" style="color:var(--green)">Reassurance signals</div><ul class="pl"><li>"I like that it tells me exactly what to do."</li><li>Walkthrough: it "made the user feel OK… non-threatening."</li><li>Read-aloud and red/green state changes were valued.</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROTOTYPE -->
+<section id="prototype" class="alt">
+  <div class="w">
+    <div class="head rv">
+      <div><div class="tag">Prototype <i>· High-fidelity wireframes</i></div><h2>One obvious next action, every screen <span class="own i">Individual</span></h2></div>
+      <p class="lead">My "Campus Safe" prototype walks through a simulated fire alert. Tap a screen to see the design decision behind it.</p>
+    </div>
+    <div class="wx rv">
+      <div class="side" id="wxL"></div>
+      <div><div class="phone"><div class="scr" id="wxScr"></div></div></div>
+      <div class="side" id="wxR"></div>
+    </div>
+    <div class="cta rv" style="justify-content:center"><a class="btn g" href="https://stony-task-17257846.figma.site/" target="_blank" rel="noopener">Open my first prototype ↗</a><a class="btn p" href="https://mess-flint-96885179.figma.site/" target="_blank" rel="noopener">Open team Version 2 ↗</a></div>
+    <h3 class="rv">Design rationale</h3>
+    <div class="g4 rv">
+      <div class="c h"><h4>Visibility</h4><p>Critical info is on screen the moment the app opens. Alert color signals threat level and proximity, backed by icons.</p></div>
+      <div class="c h"><h4>Feedback</h4><p>One step at a time, with distance, time and accessibility always visible. Arrival leads straight to check-in.</p></div>
+      <div class="c h"><h4>Error prevention</h4><p>Location checks proximity so people far away don't panic. Trusted reports keep danger status current.</p></div>
+      <div class="c h"><h4>Cognitive load</h4><p>Big type, recognizable colors and short phrases that read instantly under stress.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TEST PLAN -->
+<section id="test">
+  <div class="w">
+    <div class="head rv">
+      <div><div class="tag">Evaluate <i>· User test plan</i></div><h2>The plan I wrote to test HARRIET <span class="own i">Individual</span></h2></div>
+      <div><p class="lead">A moderated think-aloud study, 20–25 minutes per person.</p><p class="quote" style="font-size:19px">"We are testing the application, not you. There are no right or wrong answers."</p></div>
+    </div>
+    <div class="g2 rv" style="align-items:start">
+      <div id="tasks"></div>
+      <div>
+        <div class="c"><h4>How I scored each task</h4>
+          <div class="scale"><div><b>0</b>Couldn't complete</div><div><b>1</b>With assistance</div><div><b>2</b>With difficulty</div><div><b>3</b>Independently</div></div>
+          <p class="mut" style="font-size:14.5px;margin-top:14px">Plus time on task, errors, moderator hints and a 1–5 ease rating, then the 10-item SUS and eight open-ended questions.</p></div>
+        <div class="c" style="margin-top:16px"><h4>Neutral prompts only</h4><ul><li>"What are you looking for?"</li><li>"What do you expect to happen if you select that?"</li><li>"What would you do next?"</li></ul><p class="mut" style="font-size:14.5px">Never "Do you see the button in the top right?", because that gives away the answer.</p></div>
+      </div>
+    </div>
+    <h3 class="rv">HEART targets vs. what happened</h3>
+    <div class="heart rv" id="heart"></div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="results" class="alt">
+  <div class="w">
+    <div class="head rv">
+      <div><div class="tag">Results <i>· 10 students · 50 task attempts</i></div><h2>Strong learnability, with clear functional gaps</h2></div>
+      <p class="lead">Participants understood HARRIET quickly, but the chatbot and map didn't behave the way they expected. Charts are from our final presentation.</p>
+    </div>
+    <div class="g2 rv">
+      <figure class="chart"><img src="assets/ch-ease.jpg" alt="Mean task ease ratings: Home 4.5, Destination 3.8, Campus Resources 4.0, Emergency Guidance 4.2, Ask HARRIET 3.4"><figcaption>Home scored highest; Ask HARRIET lowest, because participants expected to type their own questions.</figcaption></figure>
+      <figure class="chart"><img src="assets/ch-complete.jpg" alt="Task completion breakdown: all tasks mostly independent; Ask HARRIET 7 independent and 3 blocked by prototype limitation"><figcaption>44 independent, 3 assisted, 3 blocked by prototype limits, all on Ask HARRIET.</figcaption></figure>
+      <figure class="chart"><img src="assets/ch-duration.jpg" alt="Mean task duration: Home 45.7s, Destination 57.2s, Resources 71.0s, Emergency Guidance 38.0s, Ask HARRIET 35.9s"><figcaption>Finding campus resources took longest at 71 seconds.</figcaption></figure>
+      <figure class="chart"><img src="assets/ch-errors.jpg" alt="Mean errors by task: Home 0.5, Destination 0.9, Resources 1.0, Emergency 0.4, Chatbot 0.4"><figcaption>Errors stayed at or under one per task.</figcaption></figure>
+    </div>
+    <div class="g2 rv" style="margin-top:22px">
+      <figure class="chart"><img src="assets/ch-sus.jpg" alt="SUS results: mean 78.75, median 77.5, range 62.5 to 95; participant scores P01 to P10"><figcaption>Mean SUS 78.75: 8 of 10 above the 68 benchmark, 7 of 10 met my 75 target.</figcaption></figure>
+      <figure class="chart"><img src="assets/ch-heatmap.jpg" alt="Participant-level usability heatmap for P01 to P10 across five tasks"><figcaption>Participant-level heatmap. Click any chart to enlarge.</figcaption></figure>
+    </div>
+
+    <h3 class="rv">What I found → what we changed</h3>
+    <div class="rv" id="fixes"></div>
+    <div class="todo rv" style="border-style:solid;border-color:rgba(242,177,52,.4);color:#F5D9A0"><b>Where we fell short:</b> only 3 of 10 finished emergency guidance inside my 30-second target (mean 38 s). That's the number I'd attack first, and Version 2 still needs a second round of testing.</div>
+  </div>
+</section>
+
+<!-- LEARNED -->
+<section id="learned">
+  <div class="w">
+    <div class="head rv"><div><div class="tag">Reflection</div><h2>What I learned</h2></div><p class="lead">Evaluating HARRIET reinforced that a product's value is defined by its users, not by its feature list.</p></div>
+    <div class="nums two rv">
+      <div class="c h"><h4>Looking good isn't working well</h4><p>People called HARRIET clean and easy to navigate, then got stuck when the chatbot wouldn't take typed questions. A pleasant interface can still break someone's mental model.</p></div>
+      <div class="c h"><h4>Test the assumptions, not just the screens</h4><p>We skipped free-text chat and alternate routes because we didn't think users needed them. Those were exactly what people reached for.</p></div>
+      <div class="c h"><h4>Who you recruit shapes what you learn</h4><p>All 10 participants were classmates who knew campus. Next time I'd recruit around campus, include visitors and people with accessibility needs, and offer small incentives.</p></div>
+      <div class="c h"><h4>Measure feelings in emergency design</h4><p>Time on task hides panic. Pairing SUS and HEART with observed emotion showed whether HARRIET actually calms people down.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="w">
+    <h2 class="rv">Thank you for reviewing my work.</h2>
+    <p class="lead rv" style="margin-top:16px">I'm interested in where usability, AI and policy meet: making sure emerging technology serves the people it affects.</p>
+    <div class="cta rv"><a class="btn p" href="https://mess-flint-96885179.figma.site/" target="_blank" rel="noopener">HARRIET prototype ↗</a><a class="btn g" href="https://www.linkedin.com/in/skylar-brown27/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a></div>
+    <p class="mut rv" style="margin-top:40px;font-size:14px">Team Navy Blue: Skylar Brown, Alexis Evans, Erica Okeh, Neayla Jones, Miles James, Leigh Dantes, Jaila Walker · CSCI 379 Human-Computer Interaction, Howard University</p>
+  </div>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-label="Enlarged image"><img alt=""></div>
+
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* screens */
+const screens=[
+ {img:'assets/wf-0.png',t:'Alert',c:'var(--red)',d:'The whole screen shifts to red with plain words: what, where, how close. Three big actions, nothing else competing.'},
+ {img:'assets/wf-1.png',t:'Events',c:'var(--amber)',d:'The active event is pinned on top with a "Today" tag; past events are muted so the current threat stands out.'},
+ {img:'assets/wf-2.png',t:'Safe route',c:'var(--teal)',d:'Green line is the safe route, the red pin is the fire. No map key needed: familiar colors and icons.'},
+ {img:'assets/wf-3.png',t:'Check-in',c:'var(--green)',d:'Two unambiguous choices for fast decisions under stress. "Need help" asks to confirm so it can\'t be tapped by accident.'},
+ {img:'assets/wf-4.png',t:'Help',c:'var(--sky)',d:'911, campus police and emergency contacts, plus large text, high contrast, read-aloud and vibration toggles.'}];
+
+/* hero phone */
+const hs=$('#heroScr'), hd=$('#heroDots');
+hs.innerHTML=screens.map((s,i)=>`<img src="${s.img}" alt="${s.t} screen" class="${i?'':'on'}">`).join('');
+hd.innerHTML=screens.map((s,i)=>`<button aria-label="${s.t}" class="${i?'':'on'}"></button>`).join('');
+let hi=0; const heroGo=i=>{hi=i;$$('#heroScr img').forEach((e,j)=>e.classList.toggle('on',j===i));$$('#heroDots button').forEach((e,j)=>e.classList.toggle('on',j===i))};
+$$('#heroDots button').forEach((b,i)=>b.onclick=()=>{heroGo(i);clearInterval(ht)});
+const ht=reduce?0:setInterval(()=>heroGo((hi+1)%screens.length),2800);
+
+/* wireframe explorer */
+const ws=$('#wxScr'); ws.innerHTML=screens.map((s,i)=>`<img src="${s.img}" alt="${s.t} wireframe" class="${i?'':'on'}">`).join('');
+const card=(s,i)=>`<div class="c${i?'':' on'}" data-i="${i}" tabindex="0" role="button"><h4><span class="st" style="background:${s.c}"></span>${s.t}</h4><p>${s.d}</p></div>`;
+$('#wxL').innerHTML=screens.slice(0,3).map((s,i)=>card(s,i)).join('');
+$('#wxR').innerHTML=screens.slice(3).map((s,i)=>card(s,i+3)).join('');
+$$('.wx .side .c').forEach(c=>{const go=()=>{const i=+c.dataset.i;$$('.wx .side .c').forEach(x=>x.classList.toggle('on',x===c));$$('#wxScr img').forEach((e,j)=>e.classList.toggle('on',j===i))};c.onclick=go;c.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}}});
+
+/* tabs */
+$$('[data-tabs]').forEach(t=>{const k=t.dataset.tabs;t.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{t.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===b));document.querySelector(`[data-panes="${k}"]`).querySelectorAll(':scope > .pane').forEach((p,j)=>p.classList.toggle('on',i===j))})});
+
+/* personas */
+const per=[
+ {n:'Alex Jackson',r:'20 · Business Administration student',a:'AJ',c:'var(--teal)',q:'Wants to feel safe walking alone at night without being tracked 24/7.',g:['Walk safely alone or at night','Reach emergency help in one tap','Control location sharing'],p:['Unsure which routes are safest','Fragmented campus safety tools','Worried about data privacy'],k:['One-tap emergency access','Trusted-contact check-ins','Clear data-use transparency']},
+ {n:'Monique Carter',r:'46 · High school counselor & tour chaperone',a:'MC',c:'var(--amber)',q:'Won\'t learn a complex app for a one-day campus visit.',g:['Keep her tour group together and on time','Find buildings, dining, restrooms','Get clear evacuation instructions'],p:['Getting lost on an unfamiliar campus','Students separating from the group','Accessibility needs in the group'],k:['Account-free Visitor Mode','Searchable map and tour itinerary','Step-free safe-zone routing']},
+ {n:'Dr. Marcus Bell',r:'51 · Associate Professor of Biology',a:'MB',c:'var(--sky)',q:'Needs one clear directive to move 30 students out fast.',g:['Lead a calm, orderly evacuation','Account for every student','Check building accessibility'],p:['No live roster outdoors','Unclear exit and elevator status','Vague instructor directives'],k:['Synced roster and live check-ins','Step-free exit and elevator status','One-tap class alert']}];
+const li=a=>a.map(x=>`<li>${x}</li>`).join('');
+$('#personaPanes').innerHTML=per.map((p,i)=>`<div class="pane${i?'':' on'}"><div class="per"><div class="c"><div class="av" style="background:${p.c}">${p.a}</div><h4 style="font-size:24px">${p.n}</h4><p class="mut">${p.r}</p><p class="quote" style="font-size:18px">${p.q}</p></div><div class="g3"><div class="c"><div class="tag">Goals</div><ul class="pl">${li(p.g)}</ul></div><div class="c"><div class="tag" style="color:var(--amber)">Pain points</div><ul class="pl">${li(p.p)}</ul></div><div class="c"><div class="tag" style="color:var(--green)">Key needs</div><ul class="pl">${li(p.k)}</ul></div></div></div></div>`).join('');
+
+/* storyboard */
+const sb=[['teal','Maya gets an emergency alert while visiting an unfamiliar building.'],['teal','People scatter; signs point every way and Maya can\'t tell where to go.'],['teal','A guidance robot glides toward the group. Its soft blue lights pulse and never flash.'],['teal','It turns toward the right hallway. A lit arrow shows the way, so nobody has to read.'],['teal','It moves at walking pace; the group follows the arrows.'],['amber','A barrier blocks the hall. The robot stops, its lights turn amber, everyone halts.'],['teal','It rotates to the alternate hallway and only moves after announcing the change.'],['green','Green light: "You have reached the designated safe area."']];
+$('#sb').innerHTML=sb.map((s,i)=>`<div><figure><img src="assets/sb-${i+1}.jpg" alt="Storyboard panel ${i+1}" loading="lazy"></figure><p><span class="st" style="background:var(--${s[0]})"></span><b>${i+1}.</b> ${s[1]}</p></div>`).join('');
+const sbs=$('#sb'), step=()=>sbs.firstElementChild.getBoundingClientRect().width+18;
+$('#sbPrev').onclick=()=>sbs.scrollBy({left:-step(),behavior:'smooth'});
+$('#sbNext').onclick=()=>sbs.scrollBy({left:step(),behavior:'smooth'});
+sbs.tabIndex=0; sbs.onkeydown=e=>{if(e.key==='ArrowRight')$('#sbNext').click();if(e.key==='ArrowLeft')$('#sbPrev').click()};
+
+/* task analysis */
+const ta=[['Understand the alert','Read or listen to the alert, identify the type and location, and decide whether they\'re nearby.','Alert'],['Learn more','Select "See what\'s happening," open the active event, read the description and risk level.','Events'],['Find a safe route','Select "Follow safe route," view the map, identify the route away from danger.','Safe route'],['Follow guidance','Start guidance, follow each step and the robot\'s directions, tap "Done, next step."','Safe route + robot'],['Avoid hazards','Notice warnings about unsafe buildings or stairwells and take the alternate route.','Safe route'],['Confirm arrival','Reach the gathering point and select "Arrived, check in."','Check-in'],['Report status','Open "I\'m safe?" and tap "I\'m safe" to notify responders and contacts.','Check-in'],['Request help','Choose "Safe but need help to move" or "I need emergency help," confirm, share location.','Check-in'],['Contact resources','Open Help to call 911, campus police, or alert an emergency contact.','Help'],['Adjust accessibility','Turn on large text, high contrast, spoken alerts or vibration.','Help']];
+$('#taList').innerHTML=ta.map((t,i)=>`<li class="${i?'':'on'}" tabindex="0">${t[0]}</li>`).join('');
+const taShow=i=>{$$('#taList li').forEach((l,j)=>l.classList.toggle('on',i===j));const t=ta[i];$('#taDet').innerHTML=`<div class="tag">Step ${i+1} of ${ta.length}</div><div class="big">${t[0]}</div><p style="font-size:17px">${t[1]}</p><p class="mut" style="margin-top:18px">Screen: <b style="color:var(--teal)">${t[2]}</b></p>`};
+$$('#taList li').forEach((l,i)=>{l.onclick=()=>taShow(i);l.onkeydown=e=>{if(e.key==='Enter')taShow(i)}}); taShow(0);
+
+/* test tasks */
+const tk=[['Report an emergency','You see smoke at Blackburn University Center and get out safely. Use the app to report it.',['Find "Report an Emergency"','Understand the warning about emergency services','Know when the report is finished']],['Find emergency guidance','You get an alert in a building you don\'t know. Figure out what to do next.',['Notice the alert and its severity','Know where to find instructions','Tell evacuate vs. shelter vs. wait']],['Navigate to a safe location','Find the nearest designated safe area.',['Are map symbols understandable?','Current location vs. destination clear?','Accessibility information noticed?']],['Use the chatbot','You\'re unsure what an instruction means. Ask the chatbot.',['Can they find it?','Do they know what to ask?','Can they get back to the app?']],['Find a non-emergency resource','No emergency right now. Who could you contact for help?',['Do they separate emergency features from everyday resources?']]];
+$('#tasks').innerHTML=tk.map((t,i)=>`<details${i?'':' open'}><summary><span class="n">${i+1}</span>${t[0]}</summary><div class="b"><p><i>"${t[1]}"</i></p><p class="mut" style="margin-bottom:0">What I watched for:</p><ul>${li(t[2])}</ul></div></details>`).join('');
+
+/* heart */
+const he=[['Happiness','SUS + 1–5 ratings','SUS ≥ 75','ok','78.75 mean SUS; task ease 3.98/5'],['Engagement','Explore extra features after a task','≥ 70%','fu','Needs naturalistic usage data'],['Adoption','Independent first navigation task','≥ 80%','ok','90% (9 of 10)'],['Retention','Repeat a task after one week','≥ 60% return','fu','Needs longitudinal testing'],['Task success','Completion, errors, time','≥ 90%, ≤ 1 error, ≤ 30 s','up','94% complete, 0.64 errors, but emergency mean 38 s']];
+const pl={ok:'Target met',up:'Improve',fu:'Future'};
+$('#heart').innerHTML=he.map(h=>`<div class="row"><b>${h[0]}</b><div><span class="mut">${h[1]}</span><br>Target: ${h[2]}</div><div><span class="pill ${h[3]}">${pl[h[3]]}</span><br>${h[4]}</div></div>`).join('');
+
+const fx=[['Chatbot only offered preset answers; people wanted to type',7,'Typed questions made discoverable, more responses'],['Map icons weren\'t selectable',4,'Interactive building markers'],['"You are here" marker started in the wrong spot',4,'Marker aligned with route progress'],['Campus destinations were missing',3,'Expanded search and filters'],['Only one route offered',3,'Alternate routes planned as future work']];
+$('#fixes').innerHTML=fx.map(f=>`<div class="fix"><div>${f[0]}</div><div><span class="cnt">${f[1]}</span><span class="mut">/10</span></div><div class="arrow">→ ${f[2]}</div></div>`).join('');
+
+/* reveal + animate */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;t.classList.add('in');
+  t.querySelectorAll('.fi').forEach(f=>f.style.width=f.dataset.w+'%');
+  t.querySelectorAll('.bar').forEach(b=>b.style.height=b.dataset.h+'%');
+  t.querySelectorAll('.k[data-n]').forEach(k=>{const n=+k.dataset.n,d=+(k.dataset.d||0),s=k.dataset.s||'';if(reduce){k.textContent=n.toFixed(d)+s;return}let t0;const f=ts=>{t0=t0||ts;const p=Math.min((ts-t0)/1300,1),v=n*(1-Math.pow(1-p,3));k.textContent=v.toFixed(d)+s;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)});
+  io.unobserve(t)}),{threshold:.15});
+$$('.rv').forEach(e=>io.observe(e));
+
+/* nav highlight + progress */
+const links=$$('nav .links a');
+const so=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>{const on=l.getAttribute('href')==='#'+e.target.id;l.classList.toggle('on',on);if(on){const c=l.parentElement;c.scrollLeft=l.offsetLeft-c.clientWidth/2+l.clientWidth/2}})}}),{rootMargin:'-45% 0px -50% 0px'});
+$$('section[id]').forEach(s=>so.observe(s));
+addEventListener('scroll',()=>{const h=document.documentElement;$('#prog').style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+
+/* emotional map */
+const emo=[
+ {s:'Alert arrives',e:'Startled',v:-1,c:'red',t:'"Am I affected? Is this near me?"',ev:'Research: broad campus-wide alerts leave people sorting through scattered information.',d:'Location-specific alert with a full-screen color shift that states what, where and how close.'},
+ {s:'Where do I go?',e:'Panicked',v:-2,c:'red',t:'"Which way am I supposed to go?"',ev:'Storyboard panel 2; Monique\'s concern about getting an alert without knowing where to go.',d:'One obvious next action: a single "Follow safe route" button instead of a menu.'},
+ {s:'Guidance starts',e:'Hopeful',v:0,c:'teal',t:'"Okay, something is telling me where to go."',ev:'Emergency guidance scored 4.2/5 for ease; every participant completed it.',d:'Robot approaches slowly with calm blue light and a spoken prompt that never flashes.'},
+ {s:'Following the route',e:'Reassured',v:1,c:'teal',t:'"I like that it tells me exactly what to do."',ev:'Think-aloud comment; walkthrough said the app "made the user feel OK."',d:'One step at a time with distance, time and accessibility always visible.'},
+ {s:'Path blocked',e:'Alarmed',v:-1,c:'amber',t:'"Wait, why did we stop?"',ev:'Storyboard panel 6; Mackey observation showed crowding at exits after class.',d:'Amber light, a short audio message and a full stop before any change in direction.'},
+ {s:'Reroute',e:'Relieved',v:0.5,c:'teal',t:'"It\'s taking us another way."',ev:'Storyboard panel 7: the robot announces the change before moving.',d:'Robot rotates, points the new arrow, and moves only after announcing it.'},
+ {s:'Safe area reached',e:'Safe',v:2,c:'green',t:'"We made it."',ev:'Storyboard panel 8; green consistently read as safe in testing.',d:'Green arrival state on the app and robot, plus a reminder to follow official instructions.'},
+ {s:'Safety check-in',e:'Confident',v:1,c:'green',t:'"Did that actually send?"',ev:'Test plan watched whether people knew information was sent; walkthrough flagged red/green buttons for color-blind users.',d:'Two large labeled buttons, confirmation for "need help," and text plus icons so color is never the only cue.'}];
+const col=k=>getComputedStyle(document.documentElement).getPropertyValue('--'+k).trim();
+const svg=$('#emoSvg');let emoI=0;
+$('#emoSteps').innerHTML=emo.map((x,i)=>`<button data-i="${i}"><span style="background:var(--${x.c})"></span>${x.s}</button>`).join('');
+const emoShow=i=>{emoI=i;const x=emo[i];
+ $$('#emoSteps button').forEach((b,j)=>b.classList.toggle('on',j===i));
+ svg.querySelectorAll('.pt').forEach((c,j)=>c.classList.toggle('on',j===i));
+ $('#emoDet').innerHTML=`<div><div class="tag" style="color:var(--${x.c})">${i+1}. ${x.s}</div><div class="emo-e">${x.e}</div><p class="quote" style="font-size:20px;margin:12px 0 0">${x.t}</p></div><div><h4>Evidence</h4><p>${x.ev}</p><h4 style="margin-top:14px">Design response</h4><p>${x.d}</p></div>`};
+const drawEmo=()=>{const W=svg.clientWidth,H=svg.clientHeight,px=36,py=34,n=emo.length;
+ const X=i=>px+i*(W-2*px)/(n-1),Y=v=>py+(2-v)/4*(H-2*py);
+ let d='M'+X(0)+','+Y(emo[0].v);
+ for(let i=1;i<n;i++){const x0=X(i-1),y0=Y(emo[i-1].v),x1=X(i),y1=Y(emo[i].v),m=(x0+x1)/2;d+=` C${m},${y0} ${m},${y1} ${x1},${y1}`}
+ const area=d+` L${X(n-1)},${Y(0)} L${X(0)},${Y(0)} Z`;
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ svg.innerHTML=`<defs><linearGradient id="eg" x1="0" x2="1"><stop offset="0" stop-color="${col('red')}"/><stop offset=".22" stop-color="${col('red')}"/><stop offset=".4" stop-color="${col('teal')}"/><stop offset=".58" stop-color="${col('amber')}"/><stop offset=".72" stop-color="${col('teal')}"/><stop offset=".86" stop-color="${col('green')}"/></linearGradient>
+ <linearGradient id="ef" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${col('teal')}" stop-opacity=".25"/><stop offset="1" stop-color="${col('teal')}" stop-opacity="0"/></linearGradient></defs>
+ <line x1="${px}" x2="${W-px}" y1="${Y(0)}" y2="${Y(0)}" stroke="rgba(255,255,255,.15)" stroke-dasharray="4 6"/>
+ <text x="${px-28}" y="${Y(2)+4}" class="ax">Calm</text><text x="${px-28}" y="${Y(-2)+4}" class="ax">Panic</text>
+ <path d="${area}" fill="url(#ef)" opacity=".6"/>
+ <path d="${d}" fill="none" stroke="url(#eg)" stroke-width="4" stroke-linecap="round" class="emo-line"/>
+ ${emo.map((x,i)=>`<g class="pt" data-i="${i}" tabindex="0"><circle cx="${X(i)}" cy="${Y(x.v)}" r="20" fill="transparent"/><circle cx="${X(i)}" cy="${Y(x.v)}" r="8" fill="${col('bg')}" stroke="${col(x.c)}" stroke-width="3" class="dot"/><text x="${X(i)}" y="${Y(x.v)+(x.v>=0?-18:30)}" text-anchor="${i===0?'start':i===n-1?'end':'middle'}" class="lab">${x.e}</text></g>`).join('')}`;
+ const L=svg.querySelector('.emo-line'),len=L.getTotalLength();L.style.strokeDasharray=len;L.style.strokeDashoffset=svg.dataset.drawn?0:len;
+ svg.querySelectorAll('.pt').forEach(g=>{const i=+g.dataset.i;g.onmouseenter=()=>emoShow(i);g.onclick=()=>emoShow(i);g.onkeydown=e=>{if(e.key==='Enter')emoShow(i)}});
+ emoShow(emoI)};
+$$('#emoSteps button').forEach(b=>{b.onclick=()=>emoShow(+b.dataset.i);b.onmouseenter=()=>emoShow(+b.dataset.i)});
+const emoRO=new ResizeObserver(drawEmo);emoRO.observe(svg);
+const emoIO=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){svg.dataset.drawn=1;const L=svg.querySelector('.emo-line');if(L){L.style.transition=reduce?'none':'stroke-dashoffset 2.2s cubic-bezier(.4,0,.2,1)';L.style.strokeDashoffset=0}emoIO.disconnect()}}),{threshold:.3});emoIO.observe(svg);
+
+/* spotlight on hover */
+$$('.c').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',(e.clientX-r.left)+'px');c.style.setProperty('--y',(e.clientY-r.top)+'px')}));
+/* phone tilt */
+if(!reduce)$$('.phone').forEach(ph=>{const z=ph.parentElement;z.addEventListener('pointermove',e=>{const r=z.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;ph.style.transform=`perspective(900px) rotateY(${x*14}deg) rotateX(${-y*10}deg)`});z.addEventListener('pointerleave',()=>ph.style.transform='')});
+/* stagger children */
+$$('.rv').forEach(r=>[...r.children].forEach((ch,i)=>ch.style.setProperty('--d',(i*90)+'ms')));
+/* lightbox */
+const lb=$('#lb'), lbi=lb.querySelector('img');
+document.addEventListener('click',e=>{const i=e.target.closest('figure img');if(i){lbi.src=i.src;lbi.alt=i.alt;lb.classList.add('on')}});
+lb.onclick=()=>lb.classList.remove('on');
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
+}
+</script>
+</body>
+</html>
